@@ -12,12 +12,12 @@ When it finishes, it prints the **WIF Audience** and **Service Account Email** t
 
 ## Run it in Google Cloud Shell
 
-[![Open in Cloud Shell](https://gstatic.com/cloudssh/images/open-btn.svg)](https://shell.cloud.google.com/cloudshell/editor?cloneRepo=https://github.com/bjornlll/lovable-gcp-bigquery-setup.git&open=provision.sh)
+[![Open in Cloud Shell](https://gstatic.com/cloudssh/images/open-btn.svg)](https://shell.cloud.google.com/cloudshell/editor?cloudshell_git_repo=https://github.com/bjornlll/lovable-gcp-bigquery-setup.git&cloudshell_open_in_editor=provision.sh)
 
 Or open this URL directly:
 
 ```
-https://shell.cloud.google.com/cloudshell/editor?cloneRepo=https://github.com/bjornlll/lovable-gcp-bigquery-setup.git&open=provision.sh
+https://shell.cloud.google.com/cloudshell/editor?cloudshell_git_repo=https://github.com/bjornlll/lovable-gcp-bigquery-setup.git&cloudshell_open_in_editor=provision.sh
 ```
 
 This clones the repo into your Cloud Shell environment and opens `provision.sh` in the editor.
