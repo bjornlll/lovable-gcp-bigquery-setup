@@ -1,0 +1,11 @@
+
+=== Lovable BigQuery setup ===
+
+Run this in the terminal:
+
+  ./provision.sh
+
+You'll be prompted for your GCP project ID and Lovable workspace ID
+(both come from the BigQuery connector in Lovable). When the script
+finishes, copy the printed WIF Audience and Service Account Email back
+into that connector.

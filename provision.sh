@@ -1,9 +1,22 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-# ---- FILL THESE IN ----
-GCP_PROJECT="YOUR_GCP_PROJECT_ID"
-WORKSPACE_ID="YOUR_WORKSPACE_ID"
+# ---- Required values (from the Lovable BigQuery connector) ----
+# Prompted interactively if not already set as environment variables.
+GCP_PROJECT="${GCP_PROJECT:-}"
+WORKSPACE_ID="${WORKSPACE_ID:-}"
+
+if [[ -z "${GCP_PROJECT}" ]]; then
+  read -rp "GCP project ID: " GCP_PROJECT
+fi
+if [[ -z "${WORKSPACE_ID}" ]]; then
+  read -rp "Lovable workspace ID: " WORKSPACE_ID
+fi
+
+if [[ -z "${GCP_PROJECT}" || -z "${WORKSPACE_ID}" ]]; then
+  echo "Error: both GCP project ID and Lovable workspace ID are required." >&2
+  exit 1
+fi
 
 # ---- Defaults ----
 POOL_ID="lovable-dev"
