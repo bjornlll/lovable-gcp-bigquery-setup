@@ -67,6 +67,8 @@ if ! gcloud iam service-accounts describe "${SA_EMAIL}" &>/dev/null; then
     --display-name="Lovable BigQuery Reader"
 fi
 
+sleep 5
+
 # Grant BigQuery roles
 for ROLE in "roles/bigquery.dataViewer" "roles/bigquery.jobUser"; do
   gcloud projects add-iam-policy-binding "${GCP_PROJECT}" \
